@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.2-nightly.65](https://gitlab.com/mmuenker/audiobookshelf-chart/-/compare/v0.0.2-nightly.64...v0.0.2-nightly.65) (2026-12-24)
+
+### Bug Fixes
+
+* update app version to null ([7005a2a](https://gitlab.com/mmuenker/audiobookshelf-chart/-/commit/7005a2ac08722382a44b231f19bb7971ca6dbf8e))
+
 ## [0.0.2-nightly.64](https://gitlab.com/mmuenker/audiobookshelf-chart/-/compare/v0.0.2-nightly.63...v0.0.2-nightly.64) (2026-12-23)
 
 ### Bug Fixes
